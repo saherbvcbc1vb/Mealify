@@ -1,0 +1,190 @@
+@media screen and (max-width: 1200px) {
+    
+    /* nav section */
+    
+    .container {
+        width: 95%;
+    }
+
+    nav  ul {
+        display: none;
+    }
+
+    nav .list-icon {
+        display: block;
+    }
+    
+    /* home section */
+
+
+    /* gallery section */
+
+    .agllery-cards {
+        height: 60.125rem;
+    }
+
+    /* footer section */
+    .about,
+    .contact-footer{
+        width: calc((100% - 20px) / 2);
+        order: 1;
+    }
+
+    .subscribe {
+        width: 100%;
+        order: 2;
+    }
+}
+
+@media screen and (max-width: 992px) {
+
+    .container {
+        width: 75%;
+    }
+
+    /* home section */
+
+    .home .container {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 50px;
+    }
+    .home .home-content,
+    .home .home-img {
+        width: 100%;
+    }
+    
+    .home .home-buttons {
+        justify-content: center;
+    }
+
+    .home-buttons .btn-book {
+         border-radius: 100vh;
+    }
+
+    /* chefs section */
+
+    .chefs-card {
+        width: calc((100% - 30px) / 2);
+    }
+
+     /* gallery section */
+
+     .agllery-cards {
+        height: 87rem;
+    }
+
+    .gallery-card {
+        width: calc((100% - 20px) / 2);
+    }
+
+    .pizza {
+        order: 1;
+    }
+
+    .pizza-slices {
+        order: 3;
+    }
+
+    .steak {
+        order: 5;
+    }
+
+    .omelette {
+        order: 4;
+    }
+
+    .burger {
+        order: 2;
+    }
+
+    .fride {
+        order: 6;
+    }
+
+    .kofta {
+        order: 7;
+    }
+
+    /* CONTACT section */
+
+    .input-contact input {
+        width: 100%;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 70%;
+    }
+
+    /* chefs section */
+
+    .chefs-card {
+        width: 100%;
+    }
+
+    /* gallery section */
+    
+    .agllery-cards {
+        height: auto;
+    }
+
+    .gallery-card {
+        width: 100%;
+    }
+
+    /* CONTACT section */
+
+    .contac-details {
+        width: 100%;
+    }
+
+    /* footer section */
+
+    .about,
+    .subscribe,
+    .contact-footer {
+        width: 100%;
+    }
+
+    .about {
+        order: 1;
+    }
+
+    .subscribe {
+        order: 2;
+    }
+
+    .contact-footer {
+        order: 3;
+    }
+
+}
+
+
+@media screen and (max-width: 576px) {
+
+    /* home section */
+
+    .home-buttons {
+        flex-wrap: wrap;
+    }
+
+    /* chefs section */
+
+    .chefs-img-layer::before {
+        bottom: -10px;
+    }
+
+    /* footer section */
+
+    .subscribe-box {
+        flex-direction: column;
+    }
+
+
+}
+
